@@ -11218,10 +11218,10 @@ ms@2.1.3, ms@^2.0.0, ms@^2.1.1, ms@^2.1.2, ms@^2.1.3:
   resolved "https://registry.yarnpkg.com/ms/-/ms-2.1.3.tgz#574c8138ce1d2b5861f0b44579dbadd60c6615b2"
   integrity sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==
 
-msw-storybook-addon@^3.0.3:
-  version "3.0.3"
-  resolved "https://registry.yarnpkg.com/msw-storybook-addon/-/msw-storybook-addon-3.0.3.tgz#63108897dc6f1e44fd2dd0ca6f7857409d467db2"
-  integrity sha512-4Jh4oKxqdHzqoBwe5mke9eCxfUQud5TaU5PME1476GDfelSXMkZLBTkDFehPvq5hMC8ksOkEjL5fAo4kS8d4pg==
+msw-storybook-addon@^3.0.4:
+  version "3.0.4"
+  resolved "https://registry.yarnpkg.com/msw-storybook-addon/-/msw-storybook-addon-3.0.4.tgz#e2c3ff426088ad9be8b99e7963231e232aee64b0"
+  integrity sha512-8n+jLhkbe3Z8dDGO5xCT1mPSgJ5vDd1XzVrIC4HEt2bEpF5c+GDqkjRxmpOEAsqA4SaePqlYpjliOxnASiZFrg==
 
 msw@^3.0.13:
   version "3.0.13"
